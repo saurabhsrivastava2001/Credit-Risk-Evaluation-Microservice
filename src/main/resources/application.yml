@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: credit-risk-evaluation-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/CrediRisk?createDatabaseIfNotExist=true&useSSL=false
+    username: root
+    password: Mahadev12@a
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+  
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
